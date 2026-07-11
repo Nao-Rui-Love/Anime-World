@@ -1,0 +1,236 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    background:#111;
+
+    color:white;
+
+    font-family:sans-serif;
+
+}
+
+
+
+header{
+
+    background:#222;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 50px;
+
+}
+
+
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:20px;
+
+    transition:.3s;
+
+}
+
+
+nav a:hover{
+
+    color:#ff3b3b;
+
+}
+
+
+
+/* ジャンル */
+
+.genre{
+
+    max-width:1200px;
+
+    margin:50px auto;
+
+    padding:20px;
+
+}
+
+
+
+.genre h2{
+
+    text-align:center;
+
+    font-size:40px;
+
+    margin-bottom:50px;
+
+}
+
+
+
+/* ジャンル一覧 */
+
+.genre-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+/* ジャンルカード */
+
+.genre-card{
+
+    background:#222;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.3s;
+
+}
+
+
+
+.genre-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.genre-card h3{
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+    color:#ff3b3b;
+
+}
+
+
+
+.genre-card p{
+
+    margin-bottom:20px;
+
+    line-height:1.7;
+
+}
+
+
+
+.genre-card ul{
+
+    padding-left:20px;
+
+}
+
+
+
+.genre-card li{
+
+    margin:10px 0;
+
+}
+
+
+
+/* 作品リンク用 */
+
+.genre-card a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+.genre-card a:hover{
+
+    color:#ff3b3b;
+
+}
+
+
+
+/* フッター */
+
+footer{
+
+    background:#222;
+
+    text-align:center;
+
+    padding:30px;
+
+    margin-top:50px;
+
+}
+
+
+
+/* スマホ対応 */
+
+@media(max-width:768px){
+
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+
+
+.genre h2{
+
+    font-size:30px;
+
+}
+
+
+
+.genre{
+
+    padding:20px;
+
+}
+
+
+
+.genre-card{
+
+    padding:20px;
+
+}
+
+
+}

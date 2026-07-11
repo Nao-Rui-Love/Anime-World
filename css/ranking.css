@@ -1,0 +1,235 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    background:#111;
+
+    color:white;
+
+    font-family:sans-serif;
+
+}
+
+
+
+header{
+
+    background:#222;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 50px;
+
+}
+
+
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:20px;
+
+    transition:.3s;
+
+}
+
+
+nav a:hover{
+
+    color:#ff3b3b;
+
+}
+
+
+
+/* ランキング */
+
+.ranking{
+
+    max-width:1200px;
+
+    margin:50px auto;
+
+    text-align:center;
+
+}
+
+
+
+.ranking h2{
+
+    font-size:40px;
+
+    margin-bottom:50px;
+
+}
+
+
+
+/* ランキングカード */
+
+.rank-card{
+
+    background:#222;
+
+    margin:30px auto;
+
+    width:600px;
+
+    max-width:90%;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.3s;
+
+}
+
+
+
+.rank-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.rank-card img{
+
+    width:250px;
+
+    max-width:100%;
+
+    border-radius:15px;
+
+    margin:20px 0;
+
+}
+
+
+
+.rank-number{
+
+    font-size:35px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.gold{
+
+    color:gold;
+
+}
+
+
+
+.silver{
+
+    color:silver;
+
+}
+
+
+
+.bronze{
+
+    color:#cd7f32;
+
+}
+
+
+
+.rank-card h3{
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.rank-card p{
+
+    font-size:18px;
+
+    margin:10px 0;
+
+}
+
+
+
+/* フッター */
+
+footer{
+
+    text-align:center;
+
+    padding:30px;
+
+    background:#222;
+
+    margin-top:50px;
+
+}
+
+
+
+/* スマホ対応 */
+
+@media(max-width:768px){
+
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+
+
+.ranking h2{
+
+    font-size:30px;
+
+}
+
+
+
+.rank-card{
+
+    padding:20px;
+
+}
+
+
+
+.rank-card h3{
+
+    font-size:22px;
+
+}
+
+
+}

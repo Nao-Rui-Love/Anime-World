@@ -1,0 +1,204 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    background:#111;
+
+    color:white;
+
+    font-family:sans-serif;
+
+}
+
+
+
+header{
+
+    background:#222;
+
+    padding:20px 50px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:20px;
+
+    transition:.3s;
+
+}
+
+
+
+nav a:hover{
+
+    color:#ff3b3b;
+
+}
+
+
+
+/* 詳細 */
+
+.detail{
+
+    max-width:1200px;
+
+    margin:60px auto;
+
+    display:flex;
+
+    gap:50px;
+
+    padding:0 30px;
+
+}
+
+
+
+.image img{
+
+    width:400px;
+
+    max-width:100%;
+
+    border-radius:15px;
+
+}
+
+
+
+.info{
+
+    flex:1;
+
+}
+
+
+
+.info h2{
+
+    font-size:40px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.info p{
+
+    margin:15px 0;
+
+    line-height:1.8;
+
+}
+
+
+
+.info h3{
+
+    margin-top:30px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+/* 戻るボタン */
+
+.button{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    padding:12px 25px;
+
+    background:#ff3b3b;
+
+    color:white;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+
+.button:hover{
+
+    background:#ff1f1f;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+/* スマホ対応 */
+
+@media(max-width:768px){
+
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+
+
+.detail{
+
+    flex-direction:column;
+
+    padding:20px;
+
+    margin:30px auto;
+
+}
+
+
+
+.image img{
+
+    width:100%;
+
+}
+
+
+
+.info h2{
+
+    font-size:30px;
+
+}
+
+
+}
